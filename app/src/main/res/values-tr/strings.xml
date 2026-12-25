@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Paylaşım Örneği</string>
+    <string name="message">Mesaj</string>
+    <string name="share">Paylaş</string>
+</resources>
