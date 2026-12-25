@@ -6,7 +6,9 @@ Write a message and send it to any app on the phone with the Android share sheet
 
 ## Screenshots
 
-<!-- shots -->
+| Message | Share sheet |
+| :---: | :---: |
+| <img src="docs/screenshots/message.png" width="220" alt="Message"> | <img src="docs/screenshots/sheet.png" width="220" alt="Share sheet"> |
 
 ## How it works
 
